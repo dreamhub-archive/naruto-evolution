@@ -19,7 +19,7 @@ The author's spelling of "strenght" appears 321 times and has been left as writt
 | **Contents** | 53 source files · 1 map · 183 icon sheets · 60 sounds |
 
 **Browse it with sprite previews and in-page file viewing:**
-https://archive.atomixentertainment.org/naruto-evolution
+https://atomixentertainment.org/naruto-evolution
 
 Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
 
